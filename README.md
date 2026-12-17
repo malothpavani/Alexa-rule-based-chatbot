@@ -1,71 +1,56 @@
-# Alexa - Rule-Based Chatbot
+# Alexa – Rule-Based Chatbot
 
-Alexa is a beginner-friendly rule-based chatbot built using Python. It interacts with users through text, answers predefined questions, and maintains a history of the conversation.
+A beginner-friendly rule-based chatbot built using Python. This project demonstrates fundamental Python programming concepts through an interactive chatbot.
 
-## Features
+## Versions
 
-- Greets the user by name.
-- Answers predefined questions using a Python dictionary.
-- Supports continuous conversations.
-- Handles unknown questions with rotating fallback responses.
-- Stores conversation history.
-- Counts the number of questions asked.
-- Accepts uppercase and lowercase input.
-- Handles extra spaces in user input.
-- Exits when the user types `bye`.
+### Version 1
+- Basic chatbot greeting
+- Predefined question-and-answer responses
+- Continuous conversation
+- Conversation history
+
+### Version 2
+- Modular programming using functions
+- Expanded predefined responses
+- Conversation history using Python lists
+- Question counter
+- Empty input handling
+- Improved code organization
 
 ## Technologies Used
-
 - Python 3
 - Dictionaries
+- Functions
 - Lists
-- Conditional statements
 - Loops
+- Conditional statements
 - String methods
-- User input and output
 
 ## How to Run
 
-1. Install Python 3 on your computer.
-2. Clone or download this repository.
-3. Open a terminal in the project folder.
-4. Run:
+Make sure Python 3 is installed.
+
+Run Version 1:
 
 ```bash
 python3 chatbot.py
 ```
 
-## Sample Conversation
+Run Version 2:
 
-```text
-Welcome to Alexa Chatbot!
-What is your name? Pavani
-
-Hello Pavani!
-I am Alexa your personal chatbot.
-Let's start chatting!
-
-You: what is your name
-Alexa: My name is Alexa!
-
-You: what is llm
-Alexa: LLM stands for Large Language Model.
-
-You: bye
-Alexa: Goodbye!
+```bash
+python3 chatbot_v2.py
 ```
 
-## Project Type
+## Limitations
 
-This is a rule-based chatbot. It uses predefined responses rather than a machine learning model or a Large Language Model (LLM).
+Alexa is a rule-based chatbot. It responds using predefined answers and does not generate responses using an AI or Large Language Model.
 
 ## Future Improvements
+- Integrate an LLM API
+- Add context-aware conversations
+- Improve natural language understanding
 
-- Integrate an LLM API.
-- Add more intelligent responses.
-- Build a graphical user interface.
-- Add persistent conversation memory.
-
----
-
-**Created as my first Python project while learning programming fundamentals.**
+## Author
+Pavani Maloth
